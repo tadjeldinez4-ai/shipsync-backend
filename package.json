@@ -12,10 +12,3 @@
     "express": "^4.18.2"
   }
 }
-```
-
-So your GitHub repo needs just **3 files**:
-```
-server.js        ← the big backend file
-package.json     ← paste above
-.env             ← your API keys (don't upload this to GitHub, add keys in Railway variables instead)
